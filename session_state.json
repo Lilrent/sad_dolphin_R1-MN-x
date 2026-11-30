@@ -1555,5 +1555,43 @@
         "vol_ratio": 0.53
       }
     ]
+  },
+  "2026-11-30": {
+    "eu_open": {
+      "CSG.AS": "AVOID",
+      "CSPX.L": "AVOID"
+    },
+    "eu_last": [
+      {
+        "ticker": "CSG.AS",
+        "price": 9.23,
+        "day_chg": 1.28,
+        "rsi": 32.2,
+        "ma20": 10.94,
+        "ma50": 13.1,
+        "ma200": 17.84,
+        "atr": 0.68,
+        "sl": 8.21,
+        "tp": 10.94,
+        "verdict": "AVOID",
+        "reason": "Below MA200 and MA50 \u2014 broken trend, falling knife risk.",
+        "status": "\u2014"
+      },
+      {
+        "ticker": "CSPX.L",
+        "price": 786.42,
+        "day_chg": 0.66,
+        "rsi": 44.4,
+        "ma20": 799.09,
+        "ma50": 819.67,
+        "ma200": 793.02,
+        "atr": 16.3,
+        "sl": 761.96,
+        "tp": 827.18,
+        "verdict": "AVOID",
+        "reason": "Below MA200 and MA50 \u2014 broken trend, falling knife risk.",
+        "status": "\u2014"
+      }
+    ]
   }
 }
