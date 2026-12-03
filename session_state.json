@@ -1549,48 +1549,48 @@
     "eu_last": [
       {
         "ticker": "CSG.AS",
-        "price": 9.33,
-        "day_chg": 1.75,
-        "rsi": 35.2,
+        "price": 9.34,
+        "day_chg": 1.85,
+        "rsi": 35.3,
         "ma20": 9.97,
         "ma50": 12.6,
         "ma200": 17.42,
         "atr": 0.6,
         "sl": 8.43,
-        "tp": 10.82,
+        "tp": 10.84,
         "verdict": "AVOID",
         "reason": "Below MA200 and MA50 \u2014 broken trend, falling knife risk.",
-        "status": "\u2014"
+        "status": "OFF-SCHEDULE"
       },
       {
         "ticker": "IWDA.L",
-        "price": 141.33,
-        "day_chg": 0.08,
-        "rsi": 50.0,
-        "ma20": 140.6,
-        "ma50": 144.1,
-        "ma200": 141.07,
-        "atr": 2.33,
-        "sl": 137.83,
-        "tp": 147.16,
+        "price": 141.27,
+        "day_chg": -0.19,
+        "rsi": 49.8,
+        "ma20": 140.5,
+        "ma50": 144.01,
+        "ma200": 141.11,
+        "atr": 2.24,
+        "sl": 137.91,
+        "tp": 146.87,
         "verdict": "NEUTRAL",
         "reason": "No clear setup.",
-        "status": "\u2014"
+        "status": "OFF-SCHEDULE"
       },
       {
         "ticker": "CSPX.L",
-        "price": 798.18,
-        "day_chg": -0.2,
-        "rsi": 49.2,
-        "ma20": 795.1,
-        "ma50": 817.39,
-        "ma200": 793.96,
-        "atr": 14.4,
-        "sl": 776.58,
-        "tp": 834.18,
+        "price": 796.89,
+        "day_chg": -0.39,
+        "rsi": 48.6,
+        "ma20": 794.66,
+        "ma50": 816.82,
+        "ma200": 794.25,
+        "atr": 13.85,
+        "sl": 776.12,
+        "tp": 831.51,
         "verdict": "NEUTRAL",
         "reason": "No clear setup.",
-        "status": "\u2014"
+        "status": "OFF-SCHEDULE"
       }
     ]
   }
