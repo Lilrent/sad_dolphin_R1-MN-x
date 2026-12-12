@@ -1585,5 +1585,43 @@
         "vol_ratio": 0.5
       }
     ]
+  },
+  "2026-12-12": {
+    "eu_open": {
+      "CSG.AS": "AVOID",
+      "IWDA.L": "AVOID"
+    },
+    "eu_last": [
+      {
+        "ticker": "CSG.AS",
+        "price": 8.48,
+        "day_chg": 1.61,
+        "rsi": 32.9,
+        "ma20": 9.05,
+        "ma50": 11.98,
+        "ma200": 16.87,
+        "atr": 0.56,
+        "sl": 7.64,
+        "tp": 9.87,
+        "verdict": "AVOID",
+        "reason": "Below MA200 and MA50 \u2014 broken trend, falling knife risk.",
+        "status": "\u2014"
+      },
+      {
+        "ticker": "IWDA.L",
+        "price": 136.45,
+        "day_chg": -2.27,
+        "rsi": 40.1,
+        "ma20": 139.25,
+        "ma50": 143.3,
+        "ma200": 141.23,
+        "atr": 2.12,
+        "sl": 133.27,
+        "tp": 141.76,
+        "verdict": "AVOID",
+        "reason": "Below MA200 and MA50 \u2014 broken trend, falling knife risk.",
+        "status": "\u2014"
+      }
+    ]
   }
 }
