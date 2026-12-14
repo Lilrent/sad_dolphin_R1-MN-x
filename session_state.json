@@ -1623,5 +1623,59 @@
         "status": "\u2014"
       }
     ]
+  },
+  "2026-12-14": {
+    "eu_open": {
+      "CSG.AS": "AVOID",
+      "IWDA.L": "AVOID",
+      "CSPX.L": "AVOID"
+    },
+    "eu_last": [
+      {
+        "ticker": "CSG.AS",
+        "price": 8.48,
+        "day_chg": -1.25,
+        "rsi": 32.0,
+        "ma20": 8.97,
+        "ma50": 11.87,
+        "ma200": 16.77,
+        "atr": 0.54,
+        "sl": 7.68,
+        "tp": 9.83,
+        "verdict": "AVOID",
+        "reason": "Below MA200 and MA50 \u2014 broken trend, falling knife risk.",
+        "status": "\u2014"
+      },
+      {
+        "ticker": "IWDA.L",
+        "price": 136.59,
+        "day_chg": -0.36,
+        "rsi": 39.0,
+        "ma20": 138.88,
+        "ma50": 143.1,
+        "ma200": 141.25,
+        "atr": 2.17,
+        "sl": 133.34,
+        "tp": 142.01,
+        "verdict": "AVOID",
+        "reason": "Below MA200 and MA50 \u2014 broken trend, falling knife risk.",
+        "status": "\u2014"
+      },
+      {
+        "ticker": "CSPX.L",
+        "price": 769.57,
+        "day_chg": -0.16,
+        "rsi": 38.6,
+        "ma20": 784.43,
+        "ma50": 810.85,
+        "ma200": 795.49,
+        "atr": 13.97,
+        "sl": 748.62,
+        "tp": 804.48,
+        "verdict": "AVOID",
+        "reason": "Below MA200 and MA50 \u2014 broken trend, falling knife risk.",
+        "status": "\u2014"
+      }
+    ]
   }
 }
