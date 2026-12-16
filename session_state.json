@@ -1624,5 +1624,43 @@
         "vol_ratio": 0.5
       }
     ]
+  },
+  "2026-12-16": {
+    "eu_open": {
+      "IWDA.L": "AVOID",
+      "CSPX.L": "AVOID"
+    },
+    "eu_last": [
+      {
+        "ticker": "IWDA.L",
+        "price": 135.66,
+        "day_chg": -0.68,
+        "rsi": 37.0,
+        "ma20": 138.51,
+        "ma50": 142.88,
+        "ma200": 141.26,
+        "atr": 2.17,
+        "sl": 132.41,
+        "tp": 141.08,
+        "verdict": "AVOID",
+        "reason": "Below MA200 and MA50 \u2014 broken trend, falling knife risk.",
+        "status": "\u2014"
+      },
+      {
+        "ticker": "CSPX.L",
+        "price": 764.42,
+        "day_chg": -0.67,
+        "rsi": 36.8,
+        "ma20": 782.24,
+        "ma50": 809.4,
+        "ma200": 795.62,
+        "atr": 13.92,
+        "sl": 743.53,
+        "tp": 799.23,
+        "verdict": "AVOID",
+        "reason": "Below MA200 and MA50 \u2014 broken trend, falling knife risk.",
+        "status": "\u2014"
+      }
+    ]
   }
 }
