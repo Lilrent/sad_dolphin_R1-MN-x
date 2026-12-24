@@ -1723,7 +1723,7 @@
         "ma50": 113.36,
         "ma200": 162.22,
         "atr": 9.04,
-        "sl": 73.86,
+        "sl": 73.85,
         "tp": 110.0,
         "verdict": "AVOID",
         "reason": "Below MA200 and MA50 \u2014 broken trend, falling knife risk.",
@@ -1739,7 +1739,7 @@
         "ma200": 810.04,
         "atr": 56.48,
         "sl": 676.16,
-        "tp": 902.08,
+        "tp": 902.07,
         "verdict": "AVOID",
         "reason": "Below MA200 and MA50 \u2014 broken trend, falling knife risk.",
         "status": "OFF-SCHEDULE"
