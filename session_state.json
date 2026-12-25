@@ -1680,8 +1680,8 @@
         "sl": 196.23,
         "tp": 227.99,
         "verdict": "MOMENTUM",
-        "reason": "Price > MA20 > MA50, RSI 69, green on the day (+0.1%). (Open wave \u2014 wait for confirmation.)",
-        "status": "PROVISIONAL"
+        "reason": "Price > MA20 > MA50, RSI 69, green on the day (+0.1%). Held since the open wave \u2014 confirmed.",
+        "status": "CONFIRMED"
       },
       {
         "ticker": "NVDA",
@@ -1815,8 +1815,8 @@
         "sl": 702.92,
         "tp": 795.78,
         "verdict": "MOMENTUM",
-        "reason": "Price > MA20 > MA50, RSI 69, green on the day (+1.0%). (Open wave \u2014 wait for confirmation.)",
-        "status": "PROVISIONAL"
+        "reason": "Price > MA20 > MA50, RSI 69, green on the day (+1.0%). Held since the open wave \u2014 confirmed.",
+        "status": "CONFIRMED"
       }
     ],
     "opps_last": [
