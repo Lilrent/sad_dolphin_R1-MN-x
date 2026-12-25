@@ -1654,6 +1654,21 @@
     },
     "us_last": [
       {
+        "ticker": "GOOGL",
+        "price": 292.99,
+        "day_chg": 1.23,
+        "rsi": 56.0,
+        "ma20": 282.72,
+        "ma50": 292.62,
+        "ma200": 333.9,
+        "atr": 9.01,
+        "sl": 279.48,
+        "tp": 315.51,
+        "verdict": "NEUTRAL",
+        "reason": "No clear setup.",
+        "status": "OFF-SCHEDULE"
+      },
+      {
         "ticker": "PLTR",
         "price": 208.14,
         "day_chg": 0.15,
