@@ -1596,14 +1596,14 @@
       {
         "ticker": "CSG.AS",
         "price": 8.65,
-        "day_chg": 7.14,
-        "rsi": 40.7,
-        "ma20": 8.52,
-        "ma50": 10.89,
-        "ma200": 15.89,
-        "atr": 0.51,
-        "sl": 7.88,
-        "tp": 9.92,
+        "day_chg": 2.43,
+        "rsi": 44.0,
+        "ma20": 8.49,
+        "ma50": 10.77,
+        "ma200": 15.79,
+        "atr": 0.49,
+        "sl": 7.91,
+        "tp": 9.88,
         "verdict": "AVOID",
         "reason": "Below MA200 and MA50 \u2014 broken trend, falling knife risk.",
         "status": "\u2014"
@@ -1621,6 +1621,21 @@
         "tp": 146.93,
         "verdict": "AVOID",
         "reason": "Below MA200 and MA50 \u2014 broken trend, falling knife risk.",
+        "status": "\u2014"
+      },
+      {
+        "ticker": "CSPX.L",
+        "price": 799.93,
+        "day_chg": 1.41,
+        "rsi": 53.3,
+        "ma20": 779.13,
+        "ma50": 802.33,
+        "ma200": 796.62,
+        "atr": 14.69,
+        "sl": 777.89,
+        "tp": 836.66,
+        "verdict": "NEUTRAL",
+        "reason": "No clear setup.",
         "status": "\u2014"
       }
     ]
