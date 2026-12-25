@@ -1641,6 +1641,7 @@
     ],
     "us_open": {
       "GOOGL": "NEUTRAL",
+      "PLTR": "MOMENTUM",
       "NVDA": "AVOID",
       "NOW": "AVOID",
       "SNDK": "AVOID",
@@ -1666,6 +1667,21 @@
         "verdict": "NEUTRAL",
         "reason": "No clear setup.",
         "status": "\u2014"
+      },
+      {
+        "ticker": "PLTR",
+        "price": 208.14,
+        "day_chg": 0.15,
+        "rsi": 68.7,
+        "ma20": 187.02,
+        "ma50": 180.58,
+        "ma200": 158.92,
+        "atr": 7.94,
+        "sl": 196.23,
+        "tp": 227.99,
+        "verdict": "MOMENTUM",
+        "reason": "Price > MA20 > MA50, RSI 69, green on the day (+0.1%). (Open wave \u2014 wait for confirmation.)",
+        "status": "PROVISIONAL"
       },
       {
         "ticker": "NVDA",
