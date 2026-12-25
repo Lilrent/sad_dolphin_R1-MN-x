@@ -1606,37 +1606,37 @@
         "tp": 9.88,
         "verdict": "AVOID",
         "reason": "Below MA200 and MA50 \u2014 broken trend, falling knife risk.",
-        "status": "\u2014"
+        "status": "OFF-SCHEDULE"
       },
       {
         "ticker": "IWDA.L",
         "price": 141.22,
-        "day_chg": 1.33,
-        "rsi": 52.8,
-        "ma20": 138.06,
-        "ma50": 141.78,
-        "ma200": 141.41,
-        "atr": 2.28,
-        "sl": 137.79,
-        "tp": 146.93,
+        "day_chg": 0.79,
+        "rsi": 55.3,
+        "ma20": 138.3,
+        "ma50": 141.65,
+        "ma200": 141.45,
+        "atr": 2.21,
+        "sl": 137.9,
+        "tp": 146.75,
         "verdict": "AVOID",
         "reason": "Below MA200 and MA50 \u2014 broken trend, falling knife risk.",
-        "status": "\u2014"
+        "status": "OFF-SCHEDULE"
       },
       {
         "ticker": "CSPX.L",
         "price": 799.93,
-        "day_chg": 1.41,
-        "rsi": 53.3,
-        "ma20": 779.13,
-        "ma50": 802.33,
-        "ma200": 796.62,
-        "atr": 14.69,
-        "sl": 777.89,
-        "tp": 836.66,
+        "day_chg": 0.89,
+        "rsi": 55.9,
+        "ma20": 780.46,
+        "ma50": 801.51,
+        "ma200": 796.96,
+        "atr": 14.48,
+        "sl": 778.21,
+        "tp": 836.14,
         "verdict": "NEUTRAL",
         "reason": "No clear setup.",
-        "status": "\u2014"
+        "status": "OFF-SCHEDULE"
       }
     ],
     "us_open": {
@@ -1666,7 +1666,7 @@
         "tp": 315.51,
         "verdict": "NEUTRAL",
         "reason": "No clear setup.",
-        "status": "\u2014"
+        "status": "OFF-SCHEDULE"
       },
       {
         "ticker": "PLTR",
@@ -1680,8 +1680,8 @@
         "sl": 196.23,
         "tp": 227.99,
         "verdict": "MOMENTUM",
-        "reason": "Price > MA20 > MA50, RSI 69, green on the day (+0.1%). Held since the open wave \u2014 confirmed.",
-        "status": "CONFIRMED"
+        "reason": "Price > MA20 > MA50, RSI 69, green on the day (+0.1%).",
+        "status": "OFF-SCHEDULE"
       },
       {
         "ticker": "NVDA",
@@ -1696,7 +1696,7 @@
         "tp": 163.32,
         "verdict": "AVOID",
         "reason": "Below MA200 and MA50 \u2014 broken trend, falling knife risk.",
-        "status": "\u2014"
+        "status": "OFF-SCHEDULE"
       },
       {
         "ticker": "NOW",
@@ -1711,7 +1711,7 @@
         "tp": 89.23,
         "verdict": "AVOID",
         "reason": "Below MA200 and MA50 \u2014 broken trend, falling knife risk.",
-        "status": "\u2014"
+        "status": "OFF-SCHEDULE"
       },
       {
         "ticker": "SNDK",
@@ -1726,7 +1726,7 @@
         "tp": 110.0,
         "verdict": "AVOID",
         "reason": "Below MA200 and MA50 \u2014 broken trend, falling knife risk.",
-        "status": "\u2014"
+        "status": "OFF-SCHEDULE"
       },
       {
         "ticker": "MU",
@@ -1741,7 +1741,7 @@
         "tp": 902.13,
         "verdict": "AVOID",
         "reason": "Below MA200 and MA50 \u2014 broken trend, falling knife risk.",
-        "status": "\u2014"
+        "status": "OFF-SCHEDULE"
       },
       {
         "ticker": "CRWV",
@@ -1756,7 +1756,7 @@
         "tp": 69.56,
         "verdict": "NEUTRAL",
         "reason": "No clear setup.",
-        "status": "\u2014"
+        "status": "OFF-SCHEDULE"
       },
       {
         "ticker": "INOD",
@@ -1771,7 +1771,7 @@
         "tp": 37.17,
         "verdict": "AVOID",
         "reason": "Below MA200 and MA50 \u2014 broken trend, falling knife risk.",
-        "status": "\u2014"
+        "status": "OFF-SCHEDULE"
       },
       {
         "ticker": "SOFI",
@@ -1786,7 +1786,7 @@
         "tp": 14.82,
         "verdict": "AVOID",
         "reason": "Below MA200 and MA50 \u2014 broken trend, falling knife risk.",
-        "status": "\u2014"
+        "status": "OFF-SCHEDULE"
       },
       {
         "ticker": "PGY",
@@ -1801,7 +1801,7 @@
         "tp": 16.99,
         "verdict": "AVOID",
         "reason": "Below MA200 and MA50 \u2014 broken trend, falling knife risk.",
-        "status": "\u2014"
+        "status": "OFF-SCHEDULE"
       },
       {
         "ticker": "META",
@@ -1815,8 +1815,8 @@
         "sl": 702.92,
         "tp": 795.78,
         "verdict": "MOMENTUM",
-        "reason": "Price > MA20 > MA50, RSI 69, green on the day (+1.0%). Held since the open wave \u2014 confirmed.",
-        "status": "CONFIRMED"
+        "reason": "Price > MA20 > MA50, RSI 69, green on the day (+1.0%).",
+        "status": "OFF-SCHEDULE"
       }
     ],
     "opps_last": [
