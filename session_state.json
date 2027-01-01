@@ -1576,37 +1576,37 @@
         "tp": 9.98,
         "verdict": "AVOID",
         "reason": "Below MA200 and MA50 \u2014 broken trend, falling knife risk.",
-        "status": "\u2014"
+        "status": "OFF-SCHEDULE"
       },
       {
         "ticker": "IWDA.L",
         "price": 139.63,
-        "day_chg": -1.1,
-        "rsi": 53.4,
+        "day_chg": -0.67,
+        "rsi": 50.7,
         "ma20": 138.81,
-        "ma50": 141.29,
-        "ma200": 141.62,
-        "atr": 1.94,
-        "sl": 136.72,
-        "tp": 144.48,
+        "ma50": 141.15,
+        "ma200": 141.68,
+        "atr": 1.87,
+        "sl": 136.82,
+        "tp": 144.31,
         "verdict": "AVOID",
         "reason": "Below MA200 and MA50 \u2014 broken trend, falling knife risk.",
-        "status": "\u2014"
+        "status": "OFF-SCHEDULE"
       },
       {
         "ticker": "CSPX.L",
         "price": 789.49,
-        "day_chg": -1.27,
-        "rsi": 53.5,
-        "ma20": 783.65,
-        "ma50": 799.23,
-        "ma200": 798.09,
-        "atr": 13.06,
-        "sl": 769.9,
-        "tp": 822.13,
+        "day_chg": -0.74,
+        "rsi": 50.8,
+        "ma20": 783.56,
+        "ma50": 798.35,
+        "ma200": 798.45,
+        "atr": 12.97,
+        "sl": 770.03,
+        "tp": 821.92,
         "verdict": "AVOID",
         "reason": "Below MA200 and MA50 \u2014 broken trend, falling knife risk.",
-        "status": "\u2014"
+        "status": "OFF-SCHEDULE"
       }
     ],
     "us_open": {
@@ -1635,7 +1635,7 @@
         "tp": 301.19,
         "verdict": "AVOID",
         "reason": "Below MA200 and MA50 \u2014 broken trend, falling knife risk.",
-        "status": "\u2014"
+        "status": "OFF-SCHEDULE"
       },
       {
         "ticker": "PLTR",
@@ -1650,7 +1650,7 @@
         "tp": 229.17,
         "verdict": "NEUTRAL",
         "reason": "No clear setup.",
-        "status": "\u2014"
+        "status": "OFF-SCHEDULE"
       },
       {
         "ticker": "NVDA",
@@ -1665,7 +1665,7 @@
         "tp": 153.42,
         "verdict": "AVOID",
         "reason": "Below MA200 and MA50 \u2014 broken trend, falling knife risk.",
-        "status": "\u2014"
+        "status": "OFF-SCHEDULE"
       },
       {
         "ticker": "NOW",
@@ -1680,7 +1680,7 @@
         "tp": 89.62,
         "verdict": "AVOID",
         "reason": "Below MA200 and MA50 \u2014 broken trend, falling knife risk.",
-        "status": "\u2014"
+        "status": "OFF-SCHEDULE"
       },
       {
         "ticker": "SNDK",
@@ -1695,7 +1695,7 @@
         "tp": 103.25,
         "verdict": "AVOID",
         "reason": "Below MA200 and MA50 \u2014 broken trend, falling knife risk.",
-        "status": "\u2014"
+        "status": "OFF-SCHEDULE"
       },
       {
         "ticker": "MU",
@@ -1710,7 +1710,7 @@
         "tp": 804.98,
         "verdict": "AVOID",
         "reason": "Below MA200 and MA50 \u2014 broken trend, falling knife risk.",
-        "status": "\u2014"
+        "status": "OFF-SCHEDULE"
       },
       {
         "ticker": "CRWV",
@@ -1725,7 +1725,7 @@
         "tp": 63.28,
         "verdict": "NEUTRAL",
         "reason": "No clear setup.",
-        "status": "\u2014"
+        "status": "OFF-SCHEDULE"
       },
       {
         "ticker": "INOD",
@@ -1740,7 +1740,7 @@
         "tp": 35.23,
         "verdict": "AVOID",
         "reason": "Below MA200 and MA50 \u2014 broken trend, falling knife risk.",
-        "status": "\u2014"
+        "status": "OFF-SCHEDULE"
       },
       {
         "ticker": "SOFI",
@@ -1755,7 +1755,7 @@
         "tp": 13.98,
         "verdict": "AVOID",
         "reason": "Below MA200 and MA50 \u2014 broken trend, falling knife risk.",
-        "status": "\u2014"
+        "status": "OFF-SCHEDULE"
       },
       {
         "ticker": "PGY",
@@ -1770,7 +1770,7 @@
         "tp": 15.73,
         "verdict": "AVOID",
         "reason": "Below MA200 and MA50 \u2014 broken trend, falling knife risk.",
-        "status": "\u2014"
+        "status": "OFF-SCHEDULE"
       },
       {
         "ticker": "META",
@@ -1785,7 +1785,7 @@
         "tp": 755.71,
         "verdict": "NEUTRAL",
         "reason": "No clear setup.",
-        "status": "\u2014"
+        "status": "OFF-SCHEDULE"
       }
     ],
     "opps_last": [
