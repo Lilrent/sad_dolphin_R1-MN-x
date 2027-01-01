@@ -1758,6 +1758,21 @@
         "status": "\u2014"
       },
       {
+        "ticker": "PGY",
+        "price": 13.82,
+        "day_chg": -1.95,
+        "rsi": 37.9,
+        "ma20": 14.75,
+        "ma50": 16.13,
+        "ma200": 16.56,
+        "atr": 0.76,
+        "sl": 12.67,
+        "tp": 15.73,
+        "verdict": "AVOID",
+        "reason": "Below MA200 and MA50 \u2014 broken trend, falling knife risk.",
+        "status": "\u2014"
+      },
+      {
         "ticker": "META",
         "price": 703.04,
         "day_chg": -0.3,
