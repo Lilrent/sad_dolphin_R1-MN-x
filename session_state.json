@@ -1623,6 +1623,21 @@
     },
     "us_last": [
       {
+        "ticker": "GOOGL",
+        "price": 281.04,
+        "day_chg": -0.36,
+        "rsi": 46.7,
+        "ma20": 281.59,
+        "ma50": 287.92,
+        "ma200": 333.48,
+        "atr": 8.06,
+        "sl": 268.95,
+        "tp": 301.19,
+        "verdict": "AVOID",
+        "reason": "Below MA200 and MA50 \u2014 broken trend, falling knife risk.",
+        "status": "\u2014"
+      },
+      {
         "ticker": "PLTR",
         "price": 210.44,
         "day_chg": -1.16,
@@ -1738,21 +1753,6 @@
         "atr": 0.53,
         "sl": 11.84,
         "tp": 13.98,
-        "verdict": "AVOID",
-        "reason": "Below MA200 and MA50 \u2014 broken trend, falling knife risk.",
-        "status": "\u2014"
-      },
-      {
-        "ticker": "PGY",
-        "price": 13.82,
-        "day_chg": -1.95,
-        "rsi": 37.9,
-        "ma20": 14.75,
-        "ma50": 16.13,
-        "ma200": 16.56,
-        "atr": 0.76,
-        "sl": 12.67,
-        "tp": 15.73,
         "verdict": "AVOID",
         "reason": "Below MA200 and MA50 \u2014 broken trend, falling knife risk.",
         "status": "\u2014"
